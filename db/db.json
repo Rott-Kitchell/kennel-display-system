@@ -1,0 +1,289 @@
+{
+  "facility": {
+    "areas": ["Cat House", "Cottage", "Lodge"],
+    "kennels": [
+      {
+        "id": 1,
+        "name": "C 1",
+        "area": "Cat House"
+      },
+      {
+        "id": 2,
+        "name": "C 2",
+        "area": "Cat House"
+      },
+      {
+        "id": 3,
+        "name": "C 3",
+        "area": "Cat House"
+      },
+      {
+        "id": 4,
+        "name": "C 4",
+        "area": "Cat House"
+      },
+      {
+        "id": 5,
+        "name": "C 5",
+        "area": "Cat House"
+      },
+      {
+        "id": 6,
+        "name": "C 6",
+        "area": "Cat House"
+      },
+      {
+        "id": 7,
+        "name": "C 7",
+        "area": "Cat House"
+      },
+      {
+        "id": 8,
+        "name": "C 8",
+        "area": "Cat House"
+      },
+      {
+        "id": 9,
+        "name": "R !",
+        "area": "Cat House"
+      },
+      {
+        "id": 10,
+        "name": "R 2",
+        "area": "Cat House"
+      },
+      {
+        "id": 11,
+        "name": "Cot 01",
+        "area": "Cottage"
+      },
+      {
+        "id": 12,
+        "name": "Cot 02",
+        "area": "Cottage"
+      },
+      {
+        "id": 13,
+        "name": "Cot 03",
+        "area": "Cottage"
+      },
+      {
+        "id": 14,
+        "name": "Cot 04",
+        "area": "Cottage"
+      },
+      {
+        "id": 15,
+        "name": "Cot 05",
+        "area": "Cottage"
+      },
+      {
+        "id": 16,
+        "name": "Cot 06",
+        "area": "Cottage"
+      },
+      {
+        "id": 17,
+        "name": "Cot 07",
+        "area": "Cottage"
+      },
+      {
+        "id": 18,
+        "name": "Cot 08",
+        "area": "Cottage"
+      },
+      {
+        "id": 19,
+        "name": "Cot 09",
+        "area": "Cottage"
+      },
+      {
+        "id": 20,
+        "name": "Cot 10",
+        "area": "Cottage"
+      },
+      {
+        "id": 21,
+        "name": "M 1",
+        "area": "Cottage"
+      },
+      {
+        "id": 22,
+        "name": "M 2",
+        "area": "Cottage"
+      },
+      {
+        "id": 23,
+        "name": "M 3",
+        "area": "Cottage"
+      },
+      {
+        "id": 24,
+        "name": "M 4",
+        "area": "Cottage"
+      },
+      {
+        "id": 25,
+        "name": "Overflow- Kitchen",
+        "area": "Cottage"
+      },
+      {
+        "id": 26,
+        "name": "X-CF",
+        "area": "Cottage"
+      },
+      {
+        "id": 27,
+        "name": "L 01",
+        "area": "Lodge"
+      },
+      {
+        "id": 28,
+        "name": "L 02",
+        "area": "Lodge"
+      },
+      {
+        "id": 29,
+        "name": "L 03",
+        "area": "Lodge"
+      },
+      {
+        "id": 30,
+        "name": "L 04",
+        "area": "Lodge"
+      },
+      {
+        "id": 31,
+        "name": "L 05",
+        "area": "Lodge"
+      },
+      {
+        "id": 32,
+        "name": "L 06",
+        "area": "Lodge"
+      },
+      {
+        "id": 33,
+        "name": "L 07",
+        "area": "Lodge"
+      },
+      {
+        "id": 34,
+        "name": "L 08",
+        "area": "Lodge"
+      },
+      {
+        "id": 35,
+        "name": "L 09",
+        "area": "Lodge"
+      },
+      {
+        "id": 36,
+        "name": "L 10",
+        "area": "Lodge"
+      },
+      {
+        "id": 37,
+        "name": "L 11",
+        "area": "Lodge"
+      },
+      {
+        "id": 38,
+        "name": "L 12",
+        "area": "Lodge"
+      },
+      {
+        "id": 39,
+        "name": "Overflow- Left",
+        "area": "Lodge"
+      },
+      {
+        "id": 40,
+        "name": "Overflow- Middle",
+        "area": "Lodge"
+      },
+      {
+        "id": 41,
+        "name": "Overflow- Right",
+        "area": "Lodge"
+      }
+    ]
+  },
+  "pets": [
+    {
+      "id": 4251313,
+      "image": "https://pawpartner.com/s3/image/82c1206c6407260e4fcdcb99932c767d/5e6f123f.jpg?i=eyJtb2R1bGUiOiJqclBhd3psb3ZlUGV0IiwidHlwZSI6InBldF9pbWFnZV8zMzM2Mjg3IiwiaXRlbV9pZCI6NDI1MTMxMywiaXNpemUiOjMwNjM1NSwicGlkIjozNTEzNDkwLCJzaXplIjo1MTIsImNyb3AiOiIiLCJmaWx0ZXIiOiIiLCJleHQiOiJqcGciLCJfdiI6MTc5NzcwMzc5M30%3D",
+      "name": "Sophia",
+      "species": "Dog",
+      "breed": "Schauzer (mix)",
+      "gender": "Female",
+      "born": "08-03-2024",
+      "color": "Bicolor",
+      "weight": 0,
+      "altered": true,
+      "tags": [
+        {
+          "text": "Pet Meds: Morning",
+          "borderColor": "#00FF00",
+          "backgroundColor": "#ebffeb",
+          "actionTag": false
+        },
+        {
+          "text": "Authorized Pickup: owner",
+          "borderColor": "#FF9900",
+          "backgroundColor": "#fff7eb",
+          "actionTag": false
+        },
+        {
+          "text": "Storm Anxiety",
+          "borderColor": "#666667",
+          "backgroundColor": "#f3f3f3",
+          "actionTag": true
+        },
+        {
+          "text": "Separation Anxiety",
+          "borderColor": "#0100FF",
+          "backgroundColor": "#ebebff",
+          "actionTag": true
+        }
+      ],
+      "feedings": [
+        {
+          "type": "own food",
+          "amount": "1 bag",
+          "time": ["Morning", "Evening"]
+        },
+        {
+          "type": "NO TREATS",
+          "amount": "NONE",
+          "time": ["Mid Day"]
+        }
+      ],
+      "meds": [
+        {
+          "name": "probiotics",
+          "amount": "1 baggie",
+          "time": ["Morning", "Evening"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Buddy",
+      "species": "Dog",
+      "kennelId": 27
+    },
+    {
+      "id": 3,
+      "name": "Whiskers",
+      "species": "Cat",
+      "kennelId": 2
+    },
+    {
+      "id": 4,
+      "name": "Max",
+      "species": "Dog",
+      "kennelId": 28
+    }
+  ]
+}
