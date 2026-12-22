@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "./ui/Header";
+import Header from "./_ui/Header";
 
 export const metadata: Metadata = {
   title: "Paw Partner - Kennel Display System",
