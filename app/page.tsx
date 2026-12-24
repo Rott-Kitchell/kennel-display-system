@@ -6,10 +6,11 @@ export default function Home() {
     <div className="relative pt-12 h-full my-0 bg-white">
       <div className="bg-[#F0F0F0] max-w-none w-full overflow-hidden h-full">
         <div className="m-1.5 bg-white rounded-md border-2 border-[#E6E6E6] p-1.5">
+          {/* Customer Logo, Area Selector, Date/Time */}
           <div className="h-12.5 relative pl-14 pr-1.5 text-[16px] text-black mb-1.5 select-none">
             <div className="max-w-none grid grid-cols-3">
               <div className="col-span-1">
-                <Link href="/profile">
+                <Link href="https://pawpartner.com/polar-pet-lodge">
                   <Image
                     src="/PPLLogo.png"
                     alt="Profile Image"
@@ -31,6 +32,8 @@ export default function Home() {
               </div>
             </div>
           </div>
+          {/* Kennel Display */}
+          <table className="table-fixed mt-1.5 w-full border-0 border-spacing-0"></table>
         </div>
       </div>
     </div>

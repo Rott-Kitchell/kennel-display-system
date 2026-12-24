@@ -3,207 +3,207 @@
     "areas": ["Cat House", "Cottage", "Lodge"],
     "kennels": [
       {
-        "id": 1,
+        "kennelId": 1,
         "name": "C 1",
         "area": "Cat House"
       },
       {
-        "id": 2,
+        "kennelId": 2,
         "name": "C 2",
         "area": "Cat House"
       },
       {
-        "id": 3,
+        "kennelId": 3,
         "name": "C 3",
         "area": "Cat House"
       },
       {
-        "id": 4,
+        "kennelId": 4,
         "name": "C 4",
         "area": "Cat House"
       },
       {
-        "id": 5,
+        "kennelId": 5,
         "name": "C 5",
         "area": "Cat House"
       },
       {
-        "id": 6,
+        "kennelId": 6,
         "name": "C 6",
         "area": "Cat House"
       },
       {
-        "id": 7,
+        "kennelId": 7,
         "name": "C 7",
         "area": "Cat House"
       },
       {
-        "id": 8,
+        "kennelId": 8,
         "name": "C 8",
         "area": "Cat House"
       },
       {
-        "id": 9,
+        "kennelId": 9,
         "name": "R !",
         "area": "Cat House"
       },
       {
-        "id": 10,
+        "kennelId": 10,
         "name": "R 2",
         "area": "Cat House"
       },
       {
-        "id": 11,
+        "kennelId": 11,
         "name": "Cot 01",
         "area": "Cottage"
       },
       {
-        "id": 12,
+        "kennelId": 12,
         "name": "Cot 02",
         "area": "Cottage"
       },
       {
-        "id": 13,
+        "kennelId": 13,
         "name": "Cot 03",
         "area": "Cottage"
       },
       {
-        "id": 14,
+        "kennelId": 14,
         "name": "Cot 04",
         "area": "Cottage"
       },
       {
-        "id": 15,
+        "kennelId": 15,
         "name": "Cot 05",
         "area": "Cottage"
       },
       {
-        "id": 16,
+        "kennelId": 16,
         "name": "Cot 06",
         "area": "Cottage"
       },
       {
-        "id": 17,
+        "kennelId": 17,
         "name": "Cot 07",
         "area": "Cottage"
       },
       {
-        "id": 18,
+        "kennelId": 18,
         "name": "Cot 08",
         "area": "Cottage"
       },
       {
-        "id": 19,
+        "kennelId": 19,
         "name": "Cot 09",
         "area": "Cottage"
       },
       {
-        "id": 20,
+        "kennelId": 20,
         "name": "Cot 10",
         "area": "Cottage"
       },
       {
-        "id": 21,
+        "kennelId": 21,
         "name": "M 1",
         "area": "Cottage"
       },
       {
-        "id": 22,
+        "kennelId": 22,
         "name": "M 2",
         "area": "Cottage"
       },
       {
-        "id": 23,
+        "kennelId": 23,
         "name": "M 3",
         "area": "Cottage"
       },
       {
-        "id": 24,
+        "kennelId": 24,
         "name": "M 4",
         "area": "Cottage"
       },
       {
-        "id": 25,
+        "kennelId": 25,
         "name": "Overflow- Kitchen",
         "area": "Cottage"
       },
       {
-        "id": 26,
+        "kennelId": 26,
         "name": "X-CF",
         "area": "Cottage"
       },
       {
-        "id": 27,
+        "kennelId": 27,
         "name": "L 01",
         "area": "Lodge"
       },
       {
-        "id": 28,
+        "kennelId": 28,
         "name": "L 02",
         "area": "Lodge"
       },
       {
-        "id": 29,
+        "kennelId": 29,
         "name": "L 03",
         "area": "Lodge"
       },
       {
-        "id": 30,
+        "kennelId": 30,
         "name": "L 04",
         "area": "Lodge"
       },
       {
-        "id": 31,
+        "kennelId": 31,
         "name": "L 05",
         "area": "Lodge"
       },
       {
-        "id": 32,
+        "kennelId": 32,
         "name": "L 06",
         "area": "Lodge"
       },
       {
-        "id": 33,
+        "kennelId": 33,
         "name": "L 07",
         "area": "Lodge"
       },
       {
-        "id": 34,
+        "kennelId": 34,
         "name": "L 08",
         "area": "Lodge"
       },
       {
-        "id": 35,
+        "kennelId": 35,
         "name": "L 09",
         "area": "Lodge"
       },
       {
-        "id": 36,
+        "kennelId": 36,
         "name": "L 10",
         "area": "Lodge"
       },
       {
-        "id": 37,
+        "kennelId": 37,
         "name": "L 11",
         "area": "Lodge"
       },
       {
-        "id": 38,
+        "kennelId": 38,
         "name": "L 12",
         "area": "Lodge"
       },
       {
-        "id": 39,
+        "kennelId": 39,
         "name": "Overflow- Left",
         "area": "Lodge"
       },
       {
-        "id": 40,
+        "kennelId": 40,
         "name": "Overflow- Middle",
         "area": "Lodge"
       },
       {
-        "id": 41,
+        "kennelId": 41,
         "name": "Overflow- Right",
         "area": "Lodge"
       }
@@ -211,7 +211,7 @@
   },
   "pets": [
     {
-      "id": 4251313,
+      "petId": 4251313,
       "image": "https://pawpartner.com/s3/image/82c1206c6407260e4fcdcb99932c767d/5e6f123f.jpg?i=eyJtb2R1bGUiOiJqclBhd3psb3ZlUGV0IiwidHlwZSI6InBldF9pbWFnZV8zMzM2Mjg3IiwiaXRlbV9pZCI6NDI1MTMxMywiaXNpemUiOjMwNjM1NSwicGlkIjozNTEzNDkwLCJzaXplIjo1MTIsImNyb3AiOiIiLCJmaWx0ZXIiOiIiLCJleHQiOiJqcGciLCJfdiI6MTc5NzcwMzc5M30%3D",
       "name": "Sophia",
       "species": "Dog",
@@ -271,7 +271,7 @@
       ]
     },
     {
-      "id": 4251192,
+      "petId": 4251192,
       "image": "https://pawzlove-media.s3.us-east-2.amazonaws.com/images/pet/4251192/pet_image_3336287/b12617acfd239e629b0f88a416f38484.jpg",
       "name": "Kitty Baby",
       "species": "Cat",
@@ -312,7 +312,7 @@
       "meds": []
     },
     {
-      "id": 4251314,
+      "petId": 4251314,
       "image": "https://pawzlove-media.s3.us-east-2.amazonaws.com/images/pet/4251314/pet_image_3336287/2d4a293daee55268ce7b0cc0f072ef11.jpg",
       "name": "Slim",
       "species": "Dog",
@@ -371,7 +371,7 @@
       "meds": []
     },
     {
-      "id": 4251045,
+      "petId": 4251045,
       "image": "https://pawzlove-media.s3.us-east-2.amazonaws.com/images/pet/4251045/pet_image_3336287/5362076267ff433b238284873f43a9c7.jpg",
       "name": "Maggie",
       "species": "Dog",
@@ -457,7 +457,7 @@
   ],
   "reservations": [
     {
-      "id": 1,
+      "reservationId": 1,
       "petIds": [4251313, 4251314],
       "resStartDate": "2026-12-18",
       "resStartTime": "08:00",
@@ -471,7 +471,7 @@
       "checkOutTime": ""
     },
     {
-      "id": 2,
+      "reservationId": 2,
       "resStartDate": "2026-12-18",
       "resStartTime": "08:00",
       "resEndDate": "2026-12-21",
@@ -485,7 +485,7 @@
       "petIds": [4251192]
     },
     {
-      "id": 3,
+      "reservationId": 3,
       "resStartDate": "2026-12-18",
       "resStartTime": "08:00",
       "resEndDate": "2026-12-21",
