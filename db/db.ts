@@ -1,4 +1,4 @@
-import database from "@/db/db.json";
+import databaseData from "@/db/db.json";
 
 export interface Pet {
   petId: number;
@@ -11,19 +11,29 @@ export interface Pet {
   color: string;
   weight: number;
   altered: boolean;
-  tags: [
-    text: string,
-    borderColor: string,
-    backgroundColor: string,
-    actionTag: boolean,
-  ];
-  feedings: [type: string, amount: string, time: [string], comments: string];
-  meds: [type: string, amount: string, time: [string], comments: string];
+  tags: {
+    text: string;
+    borderColor: string;
+    backgroundColor: string;
+    actionTag: boolean;
+  }[];
+  feedings: {
+    type: string;
+    amount: string;
+    time: string[];
+    comments: string;
+  }[];
+  meds: {
+    type: string;
+    amount: string;
+    time: string[];
+    comments: string;
+  }[];
 }
 
 export interface Reservation {
   reservationId: number;
-  petIds: [number];
+  petIds: number[];
   resStartDate: string;
   resStartTime: string;
   resEndDate: string;
@@ -38,9 +48,17 @@ export interface Reservation {
 
 export interface Database {
   facility: {
-    areas: [string];
-    kennels: [kennelId: number, name: string, area: string];
+    areas: string[];
+    kennels: {
+      kennelId: number;
+      name: string;
+      area: string;
+    }[];
   };
   pets: Pet[];
   reservations: Reservation[];
+}
+
+export function getDatabase(): Database {
+  return databaseData;
 }

@@ -44,7 +44,7 @@
       },
       {
         "kennelId": 9,
-        "name": "R !",
+        "name": "R 1",
         "area": "Cat House"
       },
       {
@@ -263,7 +263,7 @@
       ],
       "meds": [
         {
-          "name": "probiotics",
+          "type": "probiotics",
           "amount": "1 baggie",
           "time": ["Morning", "Evening"],
           "comments": ""
@@ -447,7 +447,7 @@
       ],
       "meds": [
         {
-          "name": "clean ears after H20 play",
+          "type": "clean ears after H20 play",
           "amount": "",
           "time": ["Special (see instructions)"],
           "comments": ""

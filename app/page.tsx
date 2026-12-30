@@ -1,7 +1,23 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { getDatabase } from "@/db/db";
+
+import { useState, useMemo } from "react";
 
 export default function Home() {
+  const { facility, pets, reservations } = getDatabase();
+  const kennels = facility.kennels;
+  const areas = facility.areas;
+
+  const [selectedFilter, setSelectedFilter] = useState<string>(areas[0]);
+
+  const filteredRows = useMemo(() => {
+    return kennels.filter((kennel) => kennel.area === selectedFilter);
+    // eslint-disable-next-line react-hooks/preserve-manual-memoization
+  }, [selectedFilter, kennels]);
+
   return (
     <div className="relative pt-12 h-full my-0 bg-white">
       <div className="bg-[#F0F0F0] max-w-none w-full overflow-hidden h-full">
@@ -24,16 +40,154 @@ export default function Home() {
                 </Link>
               </div>
               <div className="col-span-1 flex justify-center text-center items-center">
-                <select className="text-[14px] h-7.5 my-0.5 mx-1 py-0.75 pl-1.5 pr-6 rounded-[5px] align-middle select-none border-2 border-[#CCC] appearance-none bg-white bg-[url('data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0Ljk1IDEwIj48ZGVmcz48c3R5bGU+LmNscy0ye2ZpbGw6IzQ0NDt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPmFycm93czwvdGl0bGU+PHBvbHlnb24gY2xhc3M9ImNscy0yIiBwb2ludHM9IjEuNDEgNC42NyAyLjQ4IDMuMTggMy41NCA0LjY3IDEuNDEgNC42NyIvPjxwb2x5Z29uIGNsYXNzPSJjbHMtMiIgcG9pbnRzPSIzLjU0IDUuMzMgMi40OCA2LjgyIDEuNDEgNS4zMyAzLjU0IDUuMzMiLz48L3N2Zz4=')] bg-size-[10px_20px] bg-position-[right_10px_center] bg-no-repeat focus:outline-none">
-                  <option value="Cat House">Cat House</option>
-                  <option value="Cottage">Cottage</option>
-                  <option value="Lodge">Lodge</option>
+                <select
+                  id="area-filter"
+                  value={selectedFilter}
+                  onChange={(e) => setSelectedFilter(e.target.value)}
+                  className="text-[14px] h-7.5 my-0.5 mx-1 py-0.75 pl-1.5 pr-6 rounded-[5px] align-middle select-none border-2 border-[#CCC] appearance-none bg-white bg-[url('data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0Ljk1IDEwIj48ZGVmcz48c3R5bGU+LmNscy0ye2ZpbGw6IzQ0NDt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPmFycm93czwvdGl0bGU+PHBvbHlnb24gY2xhc3M9ImNscy0yIiBwb2ludHM9IjEuNDEgNC42NyAyLjQ4IDMuMTggMy41NCA0LjY3IDEuNDEgNC42NyIvPjxwb2x5Z29uIGNsYXNzPSJjbHMtMiIgcG9pbnRzPSIzLjU0IDUuMzMgMi40OCA2LjgyIDEuNDEgNS4zMyAzLjU0IDUuMzMiLz48L3N2Zz4=')] bg-size-[10px_20px] bg-position-[right_10px_center] bg-no-repeat focus:outline-none"
+                >
+                  {areas.map((area) => (
+                    <option key={area} value={area}>
+                      {area}
+                    </option>
+                  ))}
                 </select>
               </div>
             </div>
           </div>
           {/* Kennel Display */}
-          <table className="table-fixed mt-1.5 w-full border-0 border-spacing-0"></table>
+          <div className="grid grid-cols-2 overflow-auto">
+            {/* Left Table*/}
+            <table className="table-fixed mt-1.5 w-full border rounded-t-[5px] border-spacing-px border-separate border-gray-400 overflow-hidden">
+              <thead className="border-b-2 border-gray-300">
+                <tr className="divide-x divide-gray-300">
+                  <th className="text-center p-2.25 font-semibold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Kennel
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Pets
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Tags
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Feedings
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Meds
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Checkout
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-300 align-middle">
+                {filteredRows.length > 0 ? (
+                  filteredRows
+                    .slice(0, Math.ceil(filteredRows.length / 2))
+                    .map((row) => (
+                      <tr
+                        key={row.kennelId}
+                        className="odd:bg-[#F9F9F9] divide-x  divide-gray-300"
+                      >
+                        <td className="text-[13px] text-center p-2.25 font-semibold border-b border-r border-gray-300">
+                          {row.name}
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                      </tr>
+                    ))
+                ) : (
+                  <tr>
+                    <td
+                      colSpan={6}
+                      className="text-center p-4 text-sm text-gray-500"
+                    >
+                      No kennels found
+                    </td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+            {/*Right Table*/}
+            <table className="table-fixed mt-1.5 w-full border rounded-t-[5px] border-spacing-px border-separate border-gray-400 overflow-hidden">
+              <thead className="border-b-2 border-gray-300">
+                <tr className="divide-x divide-gray-300">
+                  <th className="text-center p-2.25 font-semibold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Kennel
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Pets
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Tags
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Feedings
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Meds
+                  </th>
+                  <th className="text-center p-2.25 font-bold whitespace-nowrap capitalize text-[13px] border-b-2 border-gray-300">
+                    Checkout
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-300 align-middle">
+                {filteredRows.length > 0 ? (
+                  filteredRows
+                    .slice(Math.ceil(filteredRows.length / 2))
+                    .map((row) => (
+                      <tr
+                        key={row.kennelId}
+                        className="odd:bg-[#F9F9F9] divide-x  divide-gray-300"
+                      >
+                        <td className="text-[13px] text-center p-2.25 font-semibold border-b border-r border-gray-300">
+                          {row.name}
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                        <td className="text-center p-2.25 border-b border-gray-300">
+                          -
+                        </td>
+                      </tr>
+                    ))
+                ) : (
+                  <tr>
+                    <td
+                      colSpan={6}
+                      className="text-center p-4 text-sm text-gray-500"
+                    >
+                      No kennels found
+                    </td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
